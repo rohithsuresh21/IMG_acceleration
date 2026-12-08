@@ -8,7 +8,6 @@ def prompt_enhancer(user_prompt: str) -> str:
             "http://localhost:11434/api/generate",
             json={
                 "model": "mistral",
-                "format": "json",  
                 "prompt": (
                     f"[INST] You are an image generation prompt engineer. "
                     f"Rewrite this prompt to be vivid and detailed, under 60 words. "
