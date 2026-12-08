@@ -43,7 +43,6 @@ flowchart LR
 ```bash
 git clone https://github.com/rohithsuresh21/IMG_acceleration.git
 cd IMG_acceleration
-git checkout showcase-v2
 start-studio.bat   # Windows with an NVIDIA GPU
 ```
 
@@ -51,7 +50,7 @@ start-studio.bat   # Windows with an NVIDIA GPU
 
 - The website is a front end: generation needs the server running on your GPU computer.
 - The one-click launcher has not been tested end to end yet.
-- The launcher and web demo are on the `showcase-v2` branch.
+- The web demo code is in `web/`.
 
 ---
 
